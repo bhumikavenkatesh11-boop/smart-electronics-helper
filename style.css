@@ -1,0 +1,406 @@
+html {
+    scroll-behavior: smooth;
+}
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background-color: #f2f5f9;
+margin: 0;
+padding: 50px;
+}
+
+h1 {
+color: #1f3c88;
+font-size: 40px;
+}
+
+p {
+color: #555;
+font-size: 18px;
+}
+h2 {
+margin-top: 40px;
+color: #333;
+}
+
+.component-container {
+display: flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+margin-top: 30px;
+}
+
+.component-card {
+background-color: white;
+width: 220px;
+padding: 25px;
+border-radius: 12px;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.component-card h3 {
+color: #1f3c88;
+}
+
+.component-card p {
+font-size: 15px;
+}
+
+button {
+background-color: #1f3c88;
+color: white;
+border: none;
+padding: 10px 18px;
+border-radius: 6px;
+cursor: pointer;
+}
+
+button:hover {
+background-color: #162d66;
+}
+#info-box {
+    background-color: white;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+#info-box h2 {
+    color: #1f3c88;
+    margin-top: 0;
+}
+
+#info-box p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+.calculator {
+    background-color: white;
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.calculator h2 {
+    color: #1f3c88;
+}
+
+.color-selects {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 25px 0;
+}
+
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+#result {
+    color: #1f3c88;
+    margin-top: 25px;
+}
+.resistor {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+}
+
+.resistor-body {
+    width: 300px;
+    height: 70px;
+    background-color: #d6b27a;
+    border-radius: 35px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.band {
+    width: 25px;
+    height: 70px;
+}
+
+#visual-band1 {
+    background-color: brown;
+}
+
+#visual-band2 {
+    background-color: black;
+}
+
+#visual-band3 {
+    background-color: red;
+}
+
+#visual-band4 {
+    background-color: gold;
+}
+@media (max-width: 768px) {
+    .navbar {
+    flex-direction: column;
+    gap: 15px;
+}
+
+.nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+    body {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .component-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .component-card {
+        width: 80%;
+    }
+
+    .calculator {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    .color-selects {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    select {
+        width: 80%;
+    }
+
+    .resistor-body {
+        width: 250px;
+    }
+}
+#searchInput {
+    width: 300px;
+    padding: 14px;
+    margin: 20px 0;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #1f3c88;
+}
+#darkModeBtn {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: #1f3c88;
+    color: white;
+    cursor: pointer;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode p {
+    color: #ddd;
+}
+
+.dark-mode h2 {
+    color: white;
+}
+
+.dark-mode .component-card,
+.dark-mode .calculator,
+.dark-mode #info-box {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .component-card h3,
+.dark-mode #info-box h2,
+.dark-mode #result,
+.dark-mode .calculator h2 {
+    color: #6ea8ff;
+}
+
+.dark-mode #searchInput {
+    background-color: #2b2b2b;
+    color: white;
+    border-color: #555;
+}
+.quiz {
+    background-color: white;
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quiz h2 {
+    color: #1f3c88;
+}
+
+.quiz-options {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 25px;
+}
+
+#quiz-result {
+    margin-top: 25px;
+}
+
+.dark-mode .quiz {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .quiz h2 {
+    color: #6ea8ff;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f3c88;
+    padding: 15px 25px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+}
+.component-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.component-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+button {
+    transition: transform 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+.tagline {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1f3c88;
+    margin-top: -10px;
+}
+.hero{
+    padding:70px 20px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+    color:#1f3c88;
+}
+
+.hero p{
+    width:70%;
+    margin:auto;
+    line-height:1.8;
+    font-size:18px;
+}
+footer{
+margin-top:60px;
+padding:25px;
+background:#1f3c88;
+color:white;
+text-align:center;
+}
+.about {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.about h2 {
+    color: #1f3c88;
+    margin-bottom: 25px;
+}
+
+.about p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.dark-mode .about {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .about h2 {
+    color: #6ea8ff;
+}
+
+.dark-mode .about p {
+    color: #ddd;
+}
+.component-card img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease;
+}
+
+.component-card:hover img {
+    transform: scale(1.12);
+}
+.component-card {
+    overflow: hidden;
+}
